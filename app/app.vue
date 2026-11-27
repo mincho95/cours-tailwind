@@ -6,7 +6,7 @@ const catalogs = [
 </script>
 
 <template>
-  <div class="flex flex-col min-h-screen xl:flex-row bg-background font-inter" style="-webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale">
+  <div class="flex flex-col min-h-screen md:flex-row bg-background font-inter" style="-webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale">
     <Menu />
     <main class="flex-1">
       <PageHeader title="My Catalogs" />
