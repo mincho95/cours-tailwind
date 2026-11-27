@@ -6,7 +6,7 @@ defineProps({
 
 <template>
   <div
-    class="flex flex-col gap-3 h-card p-2.25 bg-white border rounded-lg xl:flex-1"
+    class="flex flex-col gap-3 h-card p-2.25 bg-white border rounded-lg"
     :class="strong ? 'border-border-strong' : 'border-border'"
   >
     <slot />

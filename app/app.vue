@@ -12,8 +12,8 @@ const catalogs = [
       <PageHeader title="My Catalogs" />
       <section class="flex flex-col gap-2.5 px-4 pb-8">
         <div class="h-7"></div>
-        <div class="flex flex-col gap-2.5 xl:flex-row">
-          <CreateCard />
+        <div class="grid gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
+          <CreateCard class="lg:col-span-2 xl:col-span-1" />
           <CatalogCard v-for="catalog in catalogs" :key="catalog.title" v-bind="catalog" />
         </div>
       </section>
